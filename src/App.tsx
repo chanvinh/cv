@@ -105,7 +105,7 @@ const PROJECTS: Project[] = [
 const PERSONAL_PROJECTS: Project[] = [
   {
     name: "Tutor Marketplace Platform",
-    role: "Solo, full-stack",
+    role: "Full-Stack Developer",
     stack: "Next.js 16, React 19, TypeScript, NextAuth, Prisma, PostgreSQL, Zod, Tailwind CSS, LLM API",
     link: "https://github.com/chanvinh/tutor-app",
     items: [
@@ -116,7 +116,7 @@ const PERSONAL_PROJECTS: Project[] = [
   },
   {
     name: "Document Template Library",
-    role: "Solo, full-stack",
+    role: "Full-Stack Developer",
     stack: "Next.js 15, React 19, TypeScript, Tiptap, shadcn/ui, Tailwind CSS, Node.js, Express 5, MongoDB (Mongoose)",
     link: "https://github.com/chanvinh/document-template-library",
     items: [
