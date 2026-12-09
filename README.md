@@ -116,8 +116,8 @@ Full-Stack Software Engineer (Frontend-focused) · React / Next.js · TypeScript
 
 ## Personal Projects
 
-- **Tutor Marketplace Platform** (05/2026 - 06/2026) - Next.js 16, NextAuth, Prisma, PostgreSQL, LLM API - [github.com/chanvinh/tutor-app](https://github.com/chanvinh/tutor-app)
-- **Document Template Library** (11/2026) - Next.js 15, Tiptap, Express 5, MongoDB - [github.com/chanvinh/document-template-library](https://github.com/chanvinh/document-template-library)
+- **Tutor Marketplace Platform** - Next.js 16, NextAuth, Prisma, PostgreSQL, LLM API - [github.com/chanvinh/tutor-app](https://github.com/chanvinh/tutor-app)
+- **Document Template Library** - Next.js 15, Tiptap, Express 5, MongoDB - [github.com/chanvinh/document-template-library](https://github.com/chanvinh/document-template-library)
 
 ## Certifications & Awards
 

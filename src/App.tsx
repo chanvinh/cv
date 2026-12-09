@@ -21,7 +21,7 @@ const SKILLS: [string, string][] = [
 
 type Project = {
   name: string;
-  period: string;
+  period?: string;
   role: string;
   stack: string;
   link?: string;
@@ -105,7 +105,6 @@ const PROJECTS: Project[] = [
 const PERSONAL_PROJECTS: Project[] = [
   {
     name: "Tutor Marketplace Platform",
-    period: "05/2026 - 06/2026",
     role: "Solo, full-stack",
     stack: "Next.js 16, React 19, TypeScript, NextAuth, Prisma, PostgreSQL, Zod, Tailwind CSS, LLM API",
     link: "https://github.com/chanvinh/tutor-app",
@@ -117,7 +116,6 @@ const PERSONAL_PROJECTS: Project[] = [
   },
   {
     name: "Document Template Library",
-    period: "11/2026",
     role: "Solo, full-stack",
     stack: "Next.js 15, React 19, TypeScript, Tiptap, shadcn/ui, Tailwind CSS, Node.js, Express 5, MongoDB (Mongoose)",
     link: "https://github.com/chanvinh/document-template-library",
